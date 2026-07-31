@@ -1,0 +1,115 @@
+a = 1
+b = 2
+c = a+b
+print(c)
+print(type(c),type(a))
+print("hello world")
+a , b , c = 1, 2, "hello"
+print ('a=',a,'b=',b,'c=',c)
+print(type(c))  
+print(id(a))
+print(dir(a))
+# boolean
+x = 10
+y = 20
+print(x==y)
+print(x!=y)
+print(x<y)
+print(x<=y)
+print(x>y)
+print(x>=y)
+print(y)
+print(type(y), type(x))
+# type casting/conversion
+# Implicit 
+a= 2-3.0
+print(type(a))
+# Explicit 
+x= 2.2
+print(type(x),x)
+y= complex(x)
+print(type(y),y)
+
+# OPERATOR
+x = True
+y = False
+print('x and y is',x and y)
+print('x or y is',x or y)
+print('not x is',not x)
+
+# bitwise
+a = -5
+b = a <<6
+print(b)
+
+x = 10   # 00001010
+y = 4    # 00000100
+
+
+# Bitwise and
+print('x & y is',x&y)
+
+# Bitwise or
+print('x | y is',x|y)
+
+# Bitwise not
+print('~x is',~x)
+
+# Bitwise XOR
+print('x^y is',x^y)
+
+# Bitwise right shift
+print('x>>3 is',x>>3)
+
+# Bitwise left shift
+print('x<<3 is',x<<3)
+
+# string
+# indexing
+str= 'python programming is fun'
+print('str[0] =', str[0])
+print(str[-1])
+print(str.index('th'))
+# slice
+print(str[0:5])
+# slice with step
+print(str[0::3])
+print(str[::3])
+print(str[::])
+# reverse slice
+print(str[::-3])
+# string concatention
+str1= 'hello'
+str2 = ' world'
+str3 = str1+str2
+print(str3)
+print(str3[6:])
+print('y'+ str3[6:])
+
+# creating large string
+str1 = 'hello'
+print('str1*5=',str1*5)
+
+# methods
+str= ' python programming is fun '
+print(len(str))
+print(str.lower())
+print(str.upper())
+print(str.capitalize())
+print(str.strip())
+print(str.lstrip())
+print(str.rstrip())
+print(str.split())
+str= 'p y t h o n'
+print(str.split(' '))
+mylist= ['p', 'y', 't', 'h', 'o', 'n']
+mystr= ''.join(mylist)
+print(mystr)
+str= ' python programming is fun '
+print(str.find('is'))
+str= ' python programming is fun '
+newstr= str.replace('python','java')
+print(newstr)
+print('k' in str)
+age =52; name = "kakamana"
+print("mr.{}, you are {}years old.".format(name,age))

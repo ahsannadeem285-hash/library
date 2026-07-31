@@ -1,0 +1,101 @@
+# join
+list1=['this', 'is', 'getting', 'more', 'and','more','intresting']
+print("orignal (list:", list1)
+list2='/'.join(list1)
+print(list2)
+# split
+str1="this is getting more"
+list1= str1.split(" ")
+print(list1)
+# built in function
+list_num = [3, 8, 1, 6, 0, 8, 4]
+
+print("length of list: ", len(list_num))
+print("max element in list: ", max(list_num))
+print("min element in list: ",min(list_num))
+print("Sum of element in list: ",sum(list_num)) 
+list_num2 =[1,2,3]
+print(len(list_num2))
+print(max(list_num2))
+print(min(list_num2))
+print(sum(list_num2))
+# alias
+list1=[1,2,3,4]
+list2 = list1
+print("old:",id(list1))
+print("new:",id(list2))
+
+list2[2]=9
+print("old:",list1)
+print("new:",list2)
+# shallow copy
+list1=[1,2,3,4]
+list2= list1[:]
+print('ID of Old List:', id(list1))
+print('ID of New List:', id(list2))
+list2[2]=9
+print("old:",list1)
+print("new:",list2)
+
+# copy
+import copy
+list1=[1,2,3,4]
+list2= copy.copy(list1)
+print("old id:", id(list1))
+print("new id:", id(list2))
+
+list2[3]='a'
+print("old list:",list1)
+print("new list:",list2)
+
+import copy
+old=[[1,2,3],[4,5,6],[7,8,9]]
+new=copy.copy(old)
+print("old id:",id (old))
+print("new id:",id(new))
+new[2][2]="a"
+print(old)
+print(new)
+
+# deep copy
+import copy
+old=[[1,2,3],[4,5,6],[7,8,9]]
+new=copy.deepcopy(old)
+print("old id:",id (old))
+print("new id:",id(new))
+new[2][2]="a"
+print(old)
+print(new)
+
+# sorting
+list_num=[3,8,1,6,0,8,4]
+print("orignal num:", list_num)
+list_num.sort()
+print("ascending:",list_num)
+list_num.sort(reverse=True)
+print("descending:", list_num)
+
+list_num=["a","c","f","b","e","d"]
+print("orignal num:", list_num)
+list_num.sort()
+print("ascending:",list_num)
+list_num.sort(reverse=True)
+print("descending:", list_num)
+# sorting by length shadow list
+
+list1 = ['ccc', 'aaaaa', 'd', 'bb']
+list1.sort(key=len)
+print(list1)
+
+# reverse sort last = end[-1]
+def last(s):
+    return s[-1]
+list1=['abcz','xyza','bas','kiran']
+list1.sort(key=last)
+print(list1)
+
+# def last(s):
+#     return s[-1]
+list1=['abcz','xyza','bas','kiran','cat']
+list1.sort(reverse=True)
+print(list1)

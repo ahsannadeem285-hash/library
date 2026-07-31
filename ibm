@@ -1,0 +1,171 @@
+a = 123
+b = 70.9
+c = "hi python 123"
+print (type(a))
+print (type(b))
+print (type(c))
+print ("HELLO WORLD")
+# int (true)
+print(int(True))
+x = -10
+print (type(x))
+print (id(x))
+print ("IT'S MY BIRTTHDAY")
+x = (-1 == True)
+y = (1 == False)
+print("x is", x)
+print("y is", y)
+z = 0.0
+print (bool(z))
+x = ()
+print (bool(x))
+x = (2)
+print (bool(x))
+#print the type of 1.0
+print (type(1.0))
+
+# type
+x = 6/2
+print (type(x))
+x = "hello world"
+print (type(x))
+x = "hello" == "world"
+print (type(x))
+
+value_str = "123.54"
+
+value_float = float(value_str)  
+print("Converted value:", value_float)
+
+phone = 923001234567
+phone_string = (phone)
+print("Converted phone number:", phone_string)
+
+a = 54
+print (type(a), a)
+b = float(a)
+print (type(b), b)
+print (id(a)), print (id(b))
+
+#Bitwise operators in Python
+x = 10   # 00001010
+y = 4    # 00000100
+
+
+# Bitwise and
+print('x & y is',x&y)
+
+# Bitwise or
+print('x | y is',x|y)
+
+# Bitwise not
+print('~x is',~x)
+
+# Bitwise XOR
+print('x^y is',x^y)
+
+# Bitwise right shift
+print('x>>3 is',x>>3)
+
+# Bitwise left shift
+print('x<<3 is',x<<3)
+
+#Identity operators in Python
+a = 5
+b = 5.0
+print(a is b)
+print(a==b)
+
+# member ship operator
+a = 10
+b = 4
+list = [1, 2, 3, 4, 5]
+rv = a in list
+print(rv)
+rv = b in list
+print(rv)
+
+x =  30+20-40
+print(x)
+
+x = (55-5)/10
+print (x)
+
+x = 3 + 2 * 2
+print(x)
+y = (3 + 2) * 2
+print (y)
+z = x + y
+print (z)
+
+a = 1
+a = float(a)
+print   (type(a))
+
+name = "asghar"
+print (name[1])
+
+name = "asghar"
+print (name[-1])
+name = "asghar ali"
+print (name[-4])
+str1 = 'ahsan'
+
+str1 = 'xyz'
+print (id(str1))
+print (str1)
+
+str1 = "ahsan nadeem"
+print (str1[1:5])
+name = "michael jackson"
+print (name[12:])
+
+str1= "ahsan nadeem"
+print (str1[::2])
+str1= "ahsan nadeem"
+print (str1[::4])
+str1 = 'ahsan nadeem'
+str2 = ' is the best '
+str3 = (str1 + str2)
+print (str3)
+print (str3 * 3)
+print ("ahsan\n nadeem")
+print ("ahsan \t nadeem")
+print ("ahsan \ nadeem")
+print ("ahsan\\nadeem")
+# method
+a = "   thriller is the sixth studio album    "
+b = a.upper()
+print (b)
+b = a.lower()
+print (b)
+b = a.capitalize()
+print (b)
+print (len(a))
+print (a)
+b = a.strip()
+print (b)
+b = a.lstrip()
+print (b)
+str1 = 'ahsan nadeem is the best'
+rv = str1.split()
+print(rv)
+print(type(rv))
+str1 = 'ahsan nadeem is the best'
+rv = str1.split(sep ='s')
+print(rv)
+print(type(rv))
+# find
+str1 = "ahsan nadeem is the best"
+print (str1.find('nadeem'))
+
+str1 = "ahsan nadeem is the best"
+print (str1.find('nadeem'))
+print (str1.find('best'))
+# replace
+print ("hello".replace("e","a"))
+
+str1 = "welcome to learning advance python with miss kiran"
+newstr = str1.replace('pyton',rograming')
+print (str1)
+print (newstr)

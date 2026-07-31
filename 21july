@@ -1,0 +1,104 @@
+def my_function():
+    bb = 1234
+    print("Value of variable 'bb' inside function: ",bb)
+
+def f1():
+    a = 1234
+    def f2():
+        nonlocal a
+        a = a + 1
+        print("Inside the f2() function: a = ", a)
+    f2()
+    print("Inside the f1() function: a = ", a)
+
+
+f1()
+
+# quiz
+x = 5
+print(x, id(x))
+def number():
+    x = 3
+    print(x, id(x))
+    def f1():
+        nonlocal x
+        x = x * 5
+        print(x, id(x))
+    f1()
+def numb():
+    global x
+    x = x * 5
+    print(x, id(x))
+number()
+numb()    
+print(x, id(x))
+
+def get_dimensions():
+    width = 1920
+    height = 1080
+    return width, height  # Returns (1920, 1080)
+
+w, h = get_dimensions()  # Unpacking the tuple
+# advance function
+# square
+square = lambda num:num**2
+print(square(5))
+# qube
+qube= lambda num:num**3
+print(qube(2))
+# sum
+sum1= lambda a,b,c:a+b+c
+rv=sum1(5,3,2)
+print(rv)
+# sub
+sub1= lambda a,b,c:a+b*c
+rv=sum1(5,3,2)
+print(rv)
+
+myadd = lambda a, b: a+b
+mysub = lambda a, b: a-b
+mymul = lambda a, b: a*b
+
+def mycalc(op, a, b):
+    
+    return op(a,b)
+rv1 = mycalc(myadd, 8, 2)
+rv2 = mycalc(mysub, 8, 2)
+rv3 = mycalc(mymul, 8, 2)
+print(rv1, rv2, rv3)
+
+rv1= mycalc(lambda a, b:a+b,6,2)
+rv2= mycalc(lambda a, b:a-b,6,2)
+rv3= mycalc(lambda a, b:a*b,6,2)
+print(rv1,rv2,rv3)
+
+mylist=[1,2,3,4,5]
+mylists2=[]
+for a in mylist:
+    mylists2.append(a**2)
+print(mylist)
+print(mylists2)
+# map
+mylist=[1,2,3,4,5]
+map_object=map(lambda x:x**2,mylist)
+mylist2= list(map_object)
+print(mylist2)
+
+mystr=["my name is ahsan"]
+map_object=map(lambda i:i.upper(),mystr )
+mystr= list(map_object)
+print(mystr)
+
+#2list
+mylist1 = [4, 8, 3, 2]
+mylist2 = [3, 1, 2, 6]
+result=map(lambda a,b:a+b,mylist1,mylist2)
+result=list(result)
+print("sum of twq list:",result)
+
+# filter
+characters = ['i', 'z', 'b', 'a', 'd', 'f', 't', 'e','w', 'x']
+vowels = ['a', 'e', 'i', 'o', 'u']
+result= filter(lambda a:a in vowels,characters)
+result=list(result)
+print(result)

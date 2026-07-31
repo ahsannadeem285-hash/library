@@ -1,0 +1,134 @@
+def func(a,b):
+    c= a+b
+    return
+rv= func(2,3)
+print(rv)
+
+def my_length(a):
+    count=0
+    for _ in a:
+        count += 1
+    return count
+print(my_length('asif ahsan'))
+print (my_length("ali akbar"))
+print (my_length("Mary had a little lamb Little lamb, little lamb Mary had a little lamb \
+Its fleece was white as snow And everywhere that Mary went Mary went, Mary went \
+Everywhere that Mary went The lamb was sure to go"))
+def countl (a):
+    count = 0
+    for _ in a:
+        count += 1
+    return count
+print(countl("Mary had a little lamb Little lamb, little lamb Mary had a little lamb \
+Its fleece was white as snow And everywhere that Mary went Mary went, Mary went \
+Everywhere that Mary went The lamb was sure to go"))
+
+
+# def func(a):
+#     count = 2
+#     count = count + a
+#     return count
+
+
+# b = int(input("Enter a number:"))
+# c = func(b)
+# print(c)
+
+#defining a function
+def func1():
+    """ This is a docstring that describes what the function do
+        It simply display a welcome message"""
+    print("Welcome to Learning Functions in Python")
+print(func1())
+print(func1.__doc__)
+
+# argument
+def mysum3(a, b):  
+    """Calculates and return the sum of two numbers.
+    Arguments:
+       a - First number 
+       b - Second number
+    """
+    total = a + b
+    return total
+
+#calling a function
+a = 10 
+b = 15
+rv = mysum3(a, b)
+print(a, " + ", b, " = ", rv)
+
+def sumofsqaure(l1):
+    rv=0
+    for i in l1:
+        rv=rv+i*i 
+    return rv
+list1=[1,2,3]
+rv= sumofsqaure(list1)
+print('sum:',rv)
+print(type(rv))
+
+def even(num_list):
+    new_list=[]
+    for num in num_list:
+        if(num % 2==0):
+            new_list.append(num)
+    return new_list
+evenlist=even([1,2,3,4,5,6,7])      
+print(type(evenlist))
+print(evenlist)
+
+def selection_sort(a):
+    n=len(a)
+    for i in range(n):
+        min=i
+        for j in range(i+1,n):
+            if a[j]< a[min]:
+                min=j
+        a[i],a[min] = a[min],a[i]
+    return a
+num=[12,10,1,25,16,-5]
+sorted_numbers = selection_sort(num)
+print("Sorted array:", sorted_numbers)
+
+# 
+def con(a,b):
+    return(a + b)
+print(con(['a',1],['b',2]))
+
+# import time
+# time.sleep()
+# print("abc")
+
+# def simple_bot(message):
+#     responses = {"aslam a alaikum":"walikum slam",
+#                  "allah hafiz":"fi imanullah",
+#                  "kiya hal he apka":"me theek ap kesa hai",
+#                  "kia kr rhay ho":"kuch nhi"
+#     }
+#     message=message.lower()
+#     return
+# print(simple_bot(input("Please ask me anything?")))
+# print(simple_bot(input("Tell me about Python")))
+    # %load cmd_arg1.py
+# Python script to demonstrate command line arguments
+
+import sys
+
+# `sys.argv` is a list of command line arguments 
+n = len(sys.argv)   # number of command line arguments.
+print("Total arguments passed:", n)
+ 
+print("\nName of Python script:", sys.argv[0]) #name of the current Python script. 
+ 
+print("\nArguments passed:", end = " ")
+for i in range(1, n):
+    print(sys.argv[i], end = " ")
+     
+# add command line arguments and print result
+sum = 0
+for i in range(1, n):
+    sum += int(sys.argv[i])
+     
+print("\n\nResult:", sum)
+%run cmd_arg1.py 5 7 2 -10 2 5

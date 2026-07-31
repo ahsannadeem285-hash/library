@@ -1,0 +1,145 @@
+# empty list
+list1 = []
+print(type(list1))
+# integar 
+list2=[1,2,3,4]
+print(type(list2))
+# float
+list3= [1.1,2.2,3.3,4.4]
+print(type(list3))
+# string
+list4 = ["hello", "hi", "world"]
+print(type(list4))
+# boolean
+list5 = [True,False,True]
+print(type(list5))
+# nested
+list1= ["hello",90,9.6,[10,"world"]]
+print(type(list1))
+# list order
+x=[4,5,6]
+y=[4,5,6]
+print(id(x),id(y),x is y,x==y)
+x=[4,5,6]
+y=[6,4,5]
+print(id(x),id(y),x is y,x==y)
+
+# mutable 
+numbers= [10,20,30,40,50]
+print(numbers [2])
+print(id(numbers))
+numbers[2]= 555
+print("numbers:",numbers)
+print(id(numbers))
+print(type(numbers))
+
+# duplicate
+a = [1,1,2,2,3,3,4]
+print(a)
+
+# nested index
+a=["kiran",90,5.5,[10,"khursheed"]]
+print(a[3])
+print(a[0][2])
+print(a[3][1])
+print(a[3][1][4])
+print(a[3][1][6])
+# slicing
+print(a[0][0:3])
+print(a[3][1][4:])
+
+# negativel
+L= ["micheal jackson",10.1,1982]
+print(L[0])
+print(L[-3])
+print(L[1])
+print(L[-2])
+print(L[2])
+print(L[-1])
+# slicing
+L= ["micheal jackson",10.1,1982,"mj",1]
+print(L[3::])
+print(L[3:2])
+print(L[::-1])
+# stride
+a=[1,2,3,4]
+print(a[::2])
+
+# concatenation
+a=[1,2,3]
+b= a +[4,5]
+print(b)
+
+food_items1 = ['fruits', 'bread', 'veggies'] 
+food_items2 = ['meat', 'spices', 'burger']
+food = food_items1 + food_items2
+# replicating
+finalfood= food * 3
+print(food)
+print(finalfood)
+# strip
+print(food[::2])
+
+# modifying
+mylist = ['advacned python', 'machine learning', 2, 5, 7]
+mylist[0:2] =['english', 'urdu']
+print(mylist)
+# modifying TWO with same
+mylist = ['advacned python', 'machine learning', 2, 5, 7]
+mylist[0:2] =['BIG DATA']
+print(mylist)
+
+# append 
+list1= [2,4,6,8]
+list1.append(4.631)
+print(list1)
+a= list1.append("hello")
+print(list1)
+print(a)
+
+list1= [2,4,6,8]
+list1.append([4.631,'hello'])
+print(list1)
+
+# extend
+list1= [2,4,6,8]
+list1.extend([4.631,9])
+print(list1)
+a= list1.extend(["hello", 'world'])
+print(list1)
+print(a)
+
+list1=['a','b','c']
+list2=['d','e','f']
+list1.extend(list2)
+print(list1)
+
+# insert
+myfamily = ['khursheed','naila','aqsa','sana','wajeeha','basirat']
+print("myfamily:", myfamily)
+myfamily.insert(3,'kiran')
+print("after insert:", myfamily)
+
+# pop
+list1 = ['learning', 'is', 'fun', 'with', 'kiran', 'khursheed']
+print('orignal list:', list1)
+x = list1.pop()
+print("AFTER POP:" , list1)
+print("ELEMENT POPED IS:", x)
+list1 = ['learning', 'is', 'fun', 'with', 'kiran', 'khursheed']
+print('orignal list:', list1)
+x = list1.pop(2)
+print("AFTER POP:" , list1)
+print("ELEMENT POPED IS:", x)
+
+# remove
+list2 = ['learning', 'is', 'fun', 'with', 'kiran', 'khursheed', 'fun']
+print("orignal list:",list2)
+x=list2.remove('fun')
+print("after remove:",list2)
+print("return value:",x)
+
+# clear
+list2 = ['learning', 'is', 'fun', 'with', 'kiran', 'khursheed', 'fun']
+list2.clear()
+print(list2)

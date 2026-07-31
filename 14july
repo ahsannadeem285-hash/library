@@ -1,0 +1,103 @@
+# dictionaries
+# integer key
+dict1={1:"hello",2:"world"}
+print(dict1)
+print(type(dict1))
+# string key
+dict2 ={'ahsan':24,'ali':25,"najam":26}
+print(dict2)
+print(type(dict2))
+# same value
+dict3 ={"ahsan":24, "ali":24 ,"najam":24}
+print(dict3)
+# mixed keys
+dict4 = {"name":"ahsan",1:10,"abc":25,33:"xyz"}
+print(dict4)
+# dict method
+dict5 =dict({1:'hello',2:"world"})
+print(dict5)
+# empty
+dict6=dict()
+print(dict6)
+# tuple
+dict7=dict([('name','ahsan'),('age',24),('city','lahore')])
+print(dict7)
+# duplicate value
+d1={'name1':'ahsan','name2':'ahsan'}
+print(d1)
+# duplicate key
+d2={'name':'ahsan','name':'kakamana'}
+print(d2)
+# immutable key
+d3={'ali':'name',(60,70,80):'marks'}
+print(d3)
+# changing
+d3['ali']='asif'
+print(d3)
+# list in key
+# d4={'ali':'name',[60,70,80]:'marks'}
+# print(d1)
+# TypeError: unhashable type: 'list'
+d4={'name':'awais','marks':[60,70,80]}
+print(d4)
+# heterogeneous
+d5={'name':'akbar',1:10,'a':23,24:'x'}
+print(d5)
+# nested
+d6={'name':'ahsan','ocupation':'govt job','address':{'house#':3,'area':'xyz','city':'lahore'},'phone':'0300-1111111'}
+print(d6)
+# accessing value   
+print(d6['address'])
+print(d6.get('phone'))
+print(d6['ocupation'])
+print(d6['ocupation'][3])
+print(d6['ocupation'].index('t'))
+print(d6['name'])
+print(d6['name'][2])
+print(d6['phone'][5])
+print(d6.get('address'))
+print(d6.get('address').get('city'))
+print(d6.get('address').get('city').capitalize())
+print(d6.get('address').get('city').upper())
+print(d6.get('address').get('city').lower())
+print(d6.get('address').get('city')[2:6])
+# items value
+l6=d6.items()
+print(l6)
+# items key
+print(d6.keys())
+d6['address']='model town'
+print(d6)
+d6["zip code"]='54000'
+print(d6)
+# update
+d6.update({'name':'asif'})
+print(d6)
+# remove
+del d6['zip code']
+print(d6)
+# pop item LIFO
+print(d6.popitem())
+# pop key
+print(d6.pop('name'))
+print(d6)
+# clear
+a=d6.clear()
+print(a)
+
+d7 = {
+    'Name': 'ahsan', 
+    'Sex': 'Male', 
+    'Age': 24, 
+    'Height': 5.4, 
+    'Occupation': 'Student'}
+print(d7)
+age= float(input("plese enter your age"))
+if (age>=18):
+    rv=input("do you have national id card? yes/no")
+    if ((rv=='N')or(rv=='Y')):
+        print("welcome,you can vote")
+    else:
+        print("Since you donot have CNIC, so you cannot vote.")
+else:
+    print("you are too young for vote")

@@ -1,0 +1,86 @@
+if(2==2):
+   print("True")
+
+# empty 
+empty='dddd'
+if empty:
+    print("true")
+else:
+    print('false')
+
+# example
+x=2
+if(x==1):
+    print('this will execute,only if the condition is true')
+print('this will always execute')
+
+# example 1
+# x=input("enter a number")
+# x=int(x)
+# if(x%2==0):
+#     print('even')
+# else:
+#     print("odd")
+# print('bye')
+
+# example 2
+a=5
+b=10
+if(a>b):
+    print('a is greater than b.')
+    print("i'm in if block")
+else:
+    print('a is smaller than b.')
+    print("i am in else block")
+print("im neither in the if-block, nor in the else block")
+
+# example
+age=14
+rv ='adult' if age>= 18 else'chlid'
+print(rv)
+
+# nested
+# age= float(input("plese enter your age"))
+# if (age>=18):
+#     rv=input("do you have national id card? yes/no")
+#     if ((rv=='y')or(rv=='Y')):
+#         print("welcome,you can vote")
+
+#     else:
+#         print("Since you donot have CNIC, so you cannot vote.")
+# else:
+#     print("you are too young for vote")
+
+# elif
+# y=input("enter your marks:")
+# y= int(y)
+# if (y>=85):
+#     print("letter grade A")
+# elif((y>80)and (y<85)):
+#     print("letter Grade A-")
+# elif((y>77)and(y<80)):
+#     print("letter grade B+")
+# elif((y>73)and(y<77)):
+#     print("letter grade B")
+# else:
+#     print("bad grade")
+
+# lab1
+annie=1996
+jane=1999
+if annie %4==0:
+    print('annie was born in leap year')
+elif jane %4==0:
+    print('jane was born in leap year')
+else:
+    print("none of them born in leap year")
+
+# lab2
+age =int(input("enter your age:"))
+if (age>15) and (age<17):
+    print("give burger")
+elif (age>10) and (age<14):
+    print("give sandwich")
+elif (age<9):
+    print("give milk porridge")
+print("you cant take")

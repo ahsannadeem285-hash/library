@@ -1,0 +1,73 @@
+# Reverse a string in Python
+
+text = "Python is fun"
+reversed_text = text[::-1]
+
+print(reversed_text)  
+
+# Reverse the word order
+text = "python is fun"
+word = text.split()
+reversed_word = word[: : -1]
+result = "".join (reversed_word)
+print (result)
+
+# Convert the string into uppercase.
+a = "python is fun"
+b = a.upper()
+print(b)
+
+# Remove all spaces
+a = "Python is fun"
+no_spaces = a.replace(" ", "")
+print(no_spaces)
+
+# Replace vowels with #
+
+text = "python is fun"
+newtext = text.replace('o','#')
+print(newtext)
+text = "python is fun"
+newtext = text.replace('u','#')
+print(newtext)
+
+# Extract digits from a string
+
+text = "abc123xyz45"
+digits = "".join(c for c in text if c.isdigit())
+
+print(digits)  # Output: 12345
+
+# Find the maximum character
+text = "python is fun"
+step7 = max(text)
+print (step7)
+
+# Sort all characters alphabetically
+text = "python is fun"
+step8 = ''.join(sorted(text))
+print (step8)
+
+# Count the total number
+text = "python is fun"
+step9 = text.rfind(text[-1])+1
+print(step9)
+
+# Join the transformed results
+
+# regex
+import re
+s1 = "The BodyGaurd is the album"
+pattern = r"Body"
+result = re.search(pattern, s1)
+print(result)
+
+# small d
+import re
+pattern = r"\d\d\d\d\d\d\d\d\d\d"
+text = "my phone number is 1234567890"
+match = re.search(pattern, text)
+if match:
+    print("phone number found:",match.group())
+else:
+    print("not match")

@@ -1,0 +1,136 @@
+num=0
+while num<7:
+    print(num)
+    num = num +1
+print("bye bye")
+
+num=0
+while num<7:
+    num = num +1
+    print(num)
+print("bye bye")
+
+# factorial
+i = 1
+result = 1
+if i==0:
+    result =1
+else:
+    while(i<= 5):
+        result = result* i
+        print(result,":",i)
+        i +=1
+print(result)
+
+# # sum
+# n = int(input("enter number:"))
+# sum=0
+# i =1
+# while (i<=n):
+#     print('sum:',sum)
+#     sum = sum + i
+#     print("updated sum",sum)
+#     i =i+1
+#     print("counter:",i)
+# print("the sum is", sum)
+
+# while loop
+list1=['Learning', 'is', 'fun', 'with', 'Kiran Khursheed']
+count= 0
+while (count< len(list1)):
+    print(list1[count])
+    count +=1
+print(list1)
+# pop
+mylist = ['Kiran', 'Khursheed','Aqsa', 'Sana']
+print("mylist before the loop: ", mylist)
+
+x = 1
+while mylist:
+    print("This is iteration number: ", x)
+    x += 1
+    mylist.pop()
+print("mylist after the loop: ",mylist)
+
+# nested
+a=[1,2,3,4,5]
+while (a):
+    print("outer:",a.pop())
+    b=['ahsan','nadeem']
+    while(b):
+        print('\t inner:',b.pop())
+print("After both the loops end")
+print("a= ", a)
+print("b= ", b)
+
+# break
+n = 0
+while (True):
+    n = n +1
+    if(n ==5):
+        break
+    print(n)
+print("outside loop")
+# continue
+n =10
+while n >0:
+    n=n-1
+    if (n==4 or n==9):
+        continue
+    print(n)
+# for
+mylist = ['Kiran', 'Khursheed', 'Aqsa']
+
+for i in mylist:
+   
+    print( i.upper())
+print("Elements of mylist for loop")
+
+# range
+a= range(5)
+for i in a:
+    print(i)
+
+# # table
+# num = int(input("enter a number:"))
+# for i in range(1,11):
+#     print(f"{num}x{i}={num*i}")
+
+# enumerate
+mylist =['ahsan','ali','asif']
+rv=enumerate(mylist)
+print(rv)
+print(type(rv))
+
+mylist =['ahsan','ali','asif']
+print(list(enumerate(mylist)))
+
+mylist = ['ahsan', 'ali', 'asif']
+print(dict(enumerate(mylist)))
+
+friends= ['ali','najam','akbar','asif']
+for i, name in enumerate(friends):
+    print(f"the value at position{i} is {friends[i]} ")
+
+# break
+
+
+# mydict={'aqsa':90,'sana':80,'ali':81,'asif':77,'ahsan':75,'usama':70}
+# stname=input('enter a name:')
+# for name in mydict.keys():
+#     if name == stname:
+#         print(mydict[name])
+#         break
+# else:
+#     print('no entry with that name')
+# print('outside loop')
+
+
+plr=[10,9.8,10,8,4.5,2,10]
+i = 0
+rating = plr[0]
+while(i < len(plr) and rating >= 6):
+    print(rating)
+    i=i+1
+    rating = plr[i]
+    # NB2WH-TK7YR-DRYPQ-4GDH4-3YH34 key

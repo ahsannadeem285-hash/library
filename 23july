@@ -1,0 +1,52 @@
+# # try:
+# #     far = float(input("enter farenheit temprature: "))
+# #     cel =(far-32.0)*5.0/9.0
+# #     print(cel)
+# # except:
+# #     print('an error occured')
+# # print("grb going")
+
+# try:
+#     z = 45 / 3
+#     print(z)
+#     # a = 34 + 'hello'
+#     list1 = [1, 5, 9]
+#     print(list1[2])
+#     # import kakamanna             #ModuleNotFounderror
+# except ZeroDivisionError:
+#     print("ZeroDivisionError Occurred and Handled")
+# except NameError:
+#     print("NameError Occurred and Handled")
+# except TypeError:
+#     print("TypeError Occurred and Handled")
+# except IndexError:
+#     print("IndexError Occurred and Handled")
+# except ModuleNotFoundError:
+#     print("ModuleNotFoundError Occurred and Handled")
+# else:
+#     print("this will execute if try clause does not raise an excepion")
+# finally:
+#     print("this will always be executed")
+
+class car:
+    color= "white"
+    def __init__(self,maximum_speed,mileage):
+        self.maximum_speed= maximum_speed
+        self.mileage= mileage
+        self.seating_capacity= 5
+    def asign_seatinng_capacity(self,seating_capacity):
+        self .seating_capacity=seating_capacity
+    def display_properties(self):
+        print("color:" ,self.color)
+        print("maximum speed:",self.maximum_speed)
+        print("mileage:",self.mileage)
+        print("seating capacity:",self.seating_capacity)
+car1= car(200,5000)
+car1.asign_seatinng_capacity(5)
+car1.display_properties()
+
+car2= car(180,75000)
+car2.asign_seatinng_capacity(4)
+car2.display_properties()
+# my_car1= car("corrlla",10)
+# print(my_car1.maximum_speed,my_car1.mileage,my_car1.seating_capacity)

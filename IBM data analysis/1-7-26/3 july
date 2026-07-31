@@ -1,0 +1,85 @@
+# \W 
+import re
+pattern = r"\W"
+text = "hello world!"
+matches = re.findall(pattern, text)
+print("matches:", matches)
+
+# find letter
+import re
+s2 = "The bodygaurd is the best album of 'whitney houston'"
+pattern = "st"
+matches = re.findall(pattern,s2)
+print(matches)
+
+# split
+import re  
+s2 = "The bodygaurd is the best album of whitney houston'"
+pattern = "\s"
+split_array = re.split(pattern,s2)
+print(split_array)
+
+# replace
+s2 = "The bodygaurd is the best album of whitney houston'"
+pattern = r"whitney houston"
+replace = "legend"
+new_string =re.sub(pattern,replace,s2, flags= re.IGNORECASE)
+print(new_string)
+
+# addition
+a = 12
+b = 4
+c = a + b
+print(c)
+
+# slice
+d = "ABCDEF"
+print(d[:3])
+
+# stride
+e = 'clocrklelcit'
+print(e[::2])
+ 
+# upper case
+f ="You are wrong"
+f2 =f.upper()
+f = f2.lower()
+print(f2, f)
+
+# sub string
+g = "  marry had a little lamb little lamb,little lamb marry had a little lamb its fleece was white as snow And everywhere that mary went mary, mary went every where that mary went the lamb was sure to go"
+print (g.find("snow"))
+print (g.replace("marry","bob"))
+print (g.split (" "))
+
+# find string
+import re
+s3 ="house number- 1105"
+pattern = r"\d"
+match = re.search(pattern,s3)
+if match:
+    print("digit is found:",match.group())
+else:
+    print("no digit")
+
+# findall
+import re
+s3 ="house number- 1105"
+pattern = r"\d"
+match = re.findall(pattern,s3)
+if match:
+    print("digit is found:", match)
+else:
+    print("no digit")
+
+# sub function
+import re
+str1 = "the quick brown fox jumps over the lazy dog"
+str2 = re.sub(r"fox", "bear",str1)
+print (str2)
+# 2
+import re 
+pattern = r"woo"
+str1 = "how much wood a woodchuck, if woodchuck could chuck wood"
+str2 = re.findall(pattern,str1)
+print (str2)

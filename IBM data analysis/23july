@@ -1,0 +1,29 @@
+# try:
+#     far = float(input("enter farenheit temprature: "))
+#     cel =(far-32.0)*5.0/9.0
+#     print(cel)
+# except:
+#     print('an error occured')
+# print("grb going")
+
+try:
+    z = 45 / 3
+    print(z)
+    # a = 34 + 'hello'
+    list1 = [1, 5, 9]
+    print(list1[2])
+    # import kakamanna             #ModuleNotFounderror
+except ZeroDivisionError:
+    print("ZeroDivisionError Occurred and Handled")
+except NameError:
+    print("NameError Occurred and Handled")
+except TypeError:
+    print("TypeError Occurred and Handled")
+except IndexError:
+    print("IndexError Occurred and Handled")
+except ModuleNotFoundError:
+    print("ModuleNotFoundError Occurred and Handled")
+else:
+    print("this will execute if try clause does not raise an excepion")
+finally:
+    print("this will always be executed")
